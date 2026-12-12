@@ -48,3 +48,5 @@ zh_mo: 澳门繁体中文（普通话）, Macau Traditional Chinese (Mandarin)
 cmn_latn: 汉语拼音, Mandarin Chinese written in Hanyu Pinyin
 
 cmn_bopo: 注音符号, Mandarin Chinese written in Bopomofo
+
+dng: 东干语, Dungan
