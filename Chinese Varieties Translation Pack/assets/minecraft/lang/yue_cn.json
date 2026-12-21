@@ -5634,7 +5634,7 @@
   "known_server_link.website": "Website",
   "language.code": "yue-Hant_CN",
   "language.name": "粤語",
-  "language.region": "中國大陸",
+  "language.region": "中國",
   "lanServer.otherPlayers": "Settings for Other Players",
   "lanServer.port": "Port Number",
   "lanServer.port.invalid": "Not a valid port.\nLeave the edit box empty or enter a number between 1024 and 65535.",

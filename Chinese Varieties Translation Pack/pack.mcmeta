@@ -9,17 +9,7 @@
     "language":{
         "yue_cn":{
             "name":"§e粤語§r",
-            "region":"§e中國大陸§r",
-            "bidirectional": false
-        },
-        "yue_hk":{
-            "name":"§e粤語§r",
-            "region":"§e香港特别行政區§r",
-            "bidirectional": false
-        },
-        "yue_mo":{
-            "name":"§e粤語§r",
-            "region":"§e澳門特别行政区§r",
+            "region":"§e中國§r",
             "bidirectional": false
         },
         "nan_cn":{
@@ -95,6 +85,16 @@
         "cmn_bopo":{
             "name":"§eㄅㄧㄠ ㄓㄨㄣˇ ㄏㄢˋ ㄩˇ (ㄓㄨˋ ㄧㄣ ㄈㄨˊ ㄏㄠˋ)§r",
             "region":"§eㄊㄞˊ ㄨㄢ§r",
+            "bidirectional": false
+        },
+        "dng_kg":{
+            "name":"§eХуэйзў йүян§r",
+            "region":"§eХырхызстан§r",
+            "bidirectional": false
+        },
+        "wxa_cn":{
+            "name":"§e瓦鄉話§r",
+            "region":"§e中國大陸§r",
             "bidirectional": false
         }
     }
