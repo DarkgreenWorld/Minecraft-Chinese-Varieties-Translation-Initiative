@@ -15,10 +15,6 @@ This is the repository for the Minecraft Chinese varieties translation resource 
 
 yue_cn: 粤语, Cantonese
 
-yue_hk: 香港粤语, Hong Kong Cantonese 
-
-yue_mo: 澳门粤语, Macau Cantonese
-
 nan_cn: 闽南语, Hokkien
 
 nan_tw: 台湾闽南语, Taiwanese Hokkien (Taiwanese)
@@ -37,9 +33,9 @@ cnp_cn: 桂北平话, Northern Guangxi Pinghua
 
 csp_cn: 桂南平话, Southern Guangxi Pinghua
 
-czh_cn: 徽語, Huizhou Chinese
+czh_cn: 徽语, Huizhou Chinese
 
-gan_cn: 贛語, Gan Chinese
+gan_cn: 赣语, Gan Chinese
 
 zh_sg: 新加坡简体中文（华语）, Singapore Simplified Chinese (Mandarin)
 
@@ -48,3 +44,7 @@ zh_mo: 澳门繁体中文（普通话）, Macau Traditional Chinese (Mandarin)
 cmn_latn: 汉语拼音, Mandarin Chinese written in Hanyu Pinyin
 
 cmn_bopo: 注音符号, Mandarin Chinese written in Bopomofo
+
+dng_kg: 东干语, Хуэйзў йүян, Dungan
+
+wxa_cn: 瓦乡话, Waxiang Chinese
