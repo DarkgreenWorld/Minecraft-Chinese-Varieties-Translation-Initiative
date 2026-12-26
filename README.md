@@ -47,4 +47,4 @@ cmn_bopo: 注音符号, Mandarin Chinese written in Bopomofo
 
 dng_kg: 东干语, Хуэйзў йүян, Dungan
 
-wxa_cn: 瓦乡话, Waxiang Chinese
+wxa_cn: 瓦乡话, Waxianghua
