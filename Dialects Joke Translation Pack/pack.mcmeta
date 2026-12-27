@@ -1,10 +1,10 @@
 {
     "pack": {
-        "description": "Minecraft Chinese Varieties Translation Initiative",
-        "pack_format": 97,
-        "supported_formats": [ 11, 97 ],
+        "description": "Dialects Joke Translation Pack",
+        "pack_format": 104,
+        "supported_formats": [ 11, 104 ],
         "min_format": 11,
-        "max_format": [ 97, 1 ]
+        "max_format": 104
     },
     "language":{
         "cmn_guanzh":{
