@@ -28,6 +28,8 @@ This is the repository for the Minecraft Chinese varieties translation resource 
 - `zh_sg`: 新加坡简体中文（华语）, Singapore Simplified Chinese (Mandarin)
 - `zh_mo`: 澳门繁体中文（普通话）, Macau Traditional Chinese (Mandarin)
 - `cmn_latn`: 汉语拼音, Mandarin Chinese written in Hanyu Pinyin
+    - 以简体中文 (中国大陆) 为标准。
 - `cmn_bopo`: 注音符号, Mandarin Chinese written in Bopomofo
+    - 以繁體中文 (台灣) 为标准。
 - `dng_kg`: 东干语, Хуэйзў йүян, Dungan
 - `wxa_cn`: 瓦乡话, Waxianghua
